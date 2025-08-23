@@ -61,6 +61,7 @@ document.getElementById("cash-out-btn").addEventListener("click", function(){
     document.getElementById('add-money-form').style.display = 'none';
     document.getElementById('cash-out-form').style.display = 'block';
     document.getElementById('transfer-form').style.display = 'none';
+    document.getElementById('Transaction History').style.display = 'none';
 });
 
 document.getElementById("Transfer-btn").addEventListener("click", function(){
@@ -68,6 +69,7 @@ document.getElementById("Transfer-btn").addEventListener("click", function(){
     document.getElementById("cash-out-form").style.display = "none";
     document.getElementById("add-money-form").style.display = "none";
     document.getElementById('transfer-form').style.display = 'block';
+    document.getElementById('Transaction History').style.display = 'none'
 
     
 
@@ -87,6 +89,7 @@ document.getElementById("get-bonus-btn").addEventListener("click", function(){
     document.getElementById("add-money-form").style.display = "none";
     document.getElementById('transfer-form').style.display = 'none';
     document.getElementById('bonus-form').style.display = 'block';
+    document.getElementById('Transaction History').style.display = 'none'
 
     
 
@@ -99,8 +102,20 @@ document.getElementById("pay-bill-btn").addEventListener("click", function(){
     document.getElementById('transfer-form').style.display = 'none';
     document.getElementById('bonus-form').style.display = 'none';
     document.getElementById('paybill-form').style.display = 'block';
+    document.getElementById('Transaction History').style.display = 'none';
 
 });
+
+document.getElementById("Transactions-btn").addEventListener("click", function(){
+    document.getElementById('Transaction History').style.display = 'block';
+    document.getElementById('latest-payment').style.display = 'none';
+    document.getElementById("cash-out-form").style.display = "none";
+    document.getElementById("add-money-form").style.display = "none";
+    document.getElementById('transfer-form').style.display = 'none';
+    document.getElementById('bonus-form').style.display = 'none';
+    document.getElementById('paybill-form').style.display = 'none';
+});
+
 
 
 
@@ -182,5 +197,36 @@ document.getElementById("send-btn").addEventListener('click',
         document.getElementById('transfer-amount').value = '';
         document.getElementById('transfer-pin').value = '';
     }
-)
+);
+
+document.getElementById('paybill-btn').addEventListener('click',
+    function (event){
+        event.preventDefault();
+        const billerAccountNumber = document.getElementById('biller-account-number').value;
+        const amountToPay  = parseInt(document.getElementById('Amount-to-Pay').value);
+        const payBillPinNumber = parseInt(document.getElementById('paybill-Pin-Number').value);
+
+        if(payBillPinNumber.length < 11){
+            alert('please provide a valid biller Id');
+            return ;
+        }
+        if(payBillPinNumber !== validPin){
+            alert('Invalid Password');
+            return;
+        }
+
+        const availableBalance = parseInt(document.getElementById('available-balance').innerText);
+        
+        const totalAmount = availableBalance - amountToPay;
+        document.getElementById('available-balance').innerText = totalAmount;
+
+        console.log("clicked",billerAccountNumber, amountToPay);
+
+        document.getElementById('biller-account-number').value = '';
+        document.getElementById('Amount-to-Pay').value = '';
+        document.getElementById('paybill-Pin-Number').value = '';
+        document.getElementById('pay-bill').selectedIndex = 0;
+
+    }
+);
 
