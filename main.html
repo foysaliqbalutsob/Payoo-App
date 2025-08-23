@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+
+
+     <link rel="stylesheet" href="./index.css">
+
+    <!--font awesome cdn  -->
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+    <!-- daisyui cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+
+
+
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="bg-[#f4f5f7]  pb-[100px] ">
+    <header class=" min-h-[50px] max-w-lg m-auto flex justify-between px-[20px] py-[20px] border-b border-gray-400">
+        <div class="flex">
+            <img class=" h-[50px] w-[50px]" src="./assets/Group.png" alt="">
+            <div class="flex flex-col justify-center gap-2">
+                <h2 class="text-[20px] font-bold">$<span id="available-balance">45000</span></h2>
+                <p class="text-[rgba(8,8,8,0.5)] text-[14px]">Available Balance</p>
+            </div>
+
+        </div>
+
+        <div class="flex justify-center items-center">
+            <button class="btn text-[rgba(8,8,8,0.5)] rounded-[10px] px-[30px] py-[15px]"><i class="fa-solid fa-arrow-right-from-bracket rotate-180"></i>Log out</button>
+
+        </div>
+
+    </header>
+
+    <main  class="mb-9 ">
+        <!-- heading section -->
+        <section class=" max-w-lg m-auto mt-[50px]">
+            <div>
+                <h1 class="text-[rgba(8,8,8,1)] text-2xl font-bold mb-[15px]">🔥 Welcome to Payooo!</h1>
+
+                <p class=" text-[16px] text-[rgba(8,8,8,0.5)]  mb-[15px]">Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+            </div>
+        </section>
+
+        <!-- card section -->
+         <section id="card-section" class="grid grid-cols-3 gap-5 max-w-lg m-auto">
+            <div id="add-money-btn" class="box-border border border-[rgba(8,8,8,0.1)] rounded-[12px] p-4">
+                <img class="m-auto" src="./assets/wallet1.png" alt="">
+                <h1 class="text-center">Add Money</h1>
+            </div>
+            <div id="cash-out-btn" class="box-border border border-[rgba(8,8,8,0.1)] rounded-[12px] p-5">
+                <img class="m-auto" src="./assets/send1.png" alt="">
+                <h1 class="text-center">CashOut</h1>
+            </div>
+
+            <div id="Transfer-btn" class="box-border border border-[rgba(8,8,8,0.1)] rounded-[12px] p-5">
+                <img class="m-auto" src="./assets/money1.png" alt="">
+                <h1 class="text-center">Transfer Money</h1>
+            </div>
+
+            <div id="get-bonus-btn" class="box-border border border-[rgba(8,8,8,0.1)] rounded-[12px] p-5">
+                <img class="m-auto" src="./assets/bonus1.png" alt="">
+                <h1 class="text-center">Get Bonus</h1>
+            </div>
+
+            <div id="pay-bill-btn" class="box-border border border-[rgba(8,8,8,0.1)] rounded-[12px] p-4">
+                <img class="m-auto" src="./assets/purse1.png" alt="">
+                <h1 class="text-center">Pay Bill</h1>
+            </div>
+
+            <div id="Transactions-btn" class="box-border border border-[rgba(8,8,8,0.1)] rounded-[12px] p-4">
+                <img class="m-auto" src="./assets/transaction1.png" alt="">
+                <h1 class="text-center">Transactions</h1>
+            </div>
+
+           
+         </section>
+
+        <!-- card section end -->
+          
+        
+
+
+    </main>
+
+
+<!-- all form section -->
+
+<!-- latest payment form -->
+<section id="latest-payment" class="max-w-lg m-auto mt-[50px] text-[rgba(8,8,8,0.7)]">
+    <div class="flex justify-between ">
+        <h2 class="font-bold">Latest Payment</h2>
+        <p>see all</p>
+    </div>
+
+    <!--latest payment card section -->
+    <div>
+
+        <div class=" bg-white  p-2.5 border border-[rgba(8,8,8,0.1)] rounded-[12px] mt-4">
+            <div class="flex gap-2.5">
+                <div class=" p-2.5 rounded-full bg-[#f4f5f7] ">
+                    <img class="" src="./assets/purse1.png" alt="">
+                </div>
+                <div>
+                    <h1 class="font-bold text-[16px]">Electricity Bill</h1>
+                    <p>Today 01:44 AM</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class=" bg-white  p-2.5 border border-[rgba(8,8,8,0.1)] rounded-[12px] mt-4">
+            <div class="flex gap-2.5">
+                <div class=" p-2.5 rounded-full bg-[#f4f5f7] ">
+                    <img class="" src="./assets/purse1.png" alt="">
+                </div>
+                <div>
+                    <h1 class="font-bold text-[16px]">Gas Bill</h1>
+                    <p>Today 01:44 AM</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class=" bg-white  p-2.5 border border-[rgba(8,8,8,0.1)] rounded-[12px] mt-4">
+            <div class="flex gap-2.5">
+                <div class=" p-2.5 rounded-full bg-[#f4f5f7] ">
+                    <img class="" src="./assets/purse1.png" alt="">
+                </div>
+                <div>
+                    <h1 class="font-bold text-[16px]">Bank Deposit</h1>
+                    <p>Today 01:44 AM</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class=" bg-white  p-2.5 border border-[rgba(8,8,8,0.1)] rounded-[12px] mt-4">
+            <div class="flex gap-2.5">
+                <div class=" p-2.5 rounded-full bg-[#f4f5f7] ">
+                    <img class="" src="./assets/purse1.png" alt="">
+                </div>
+                <div>
+                    <h1 class="font-bold text-[16px]">Mobile Recharge</h1>
+                    <p>Today 01:44 AM</p>
+                </div>
+            </div>
+
+        </div>
+       
+
+
+
+
+
+
+
+
+
+    </div>
+</section>
+
+
+
+
+
+<!-- add money form -->
+<section id="add-money-form" class="max-w-lg m-auto mt-[10px]" style="display:none;">
+  <h1 class="mb-4 pl-3 text-[18px] font-bold">Add Money</h1>
+  <form class="rounded-3xl bg-white px-7">  
+    <!-- Select Bank -->
+<div class="py-5">
+  <label for="bank" class="font-semibold">Select A Bank</label>
+  <select id="bank" class="select w-full bg-[#f4f5f7] rounded-[30px] mt-3 border-none">
+    <option disabled selected>Select bank</option>
+    <option>Sonali Bank</option>
+    <option>Janata Bank</option>
+    <option>Agrani Bank</option>
+    <option>Rupali Bank</option>
+    <option>Pubali Bank</option>
+    <option>UCBL (United Commercial Bank)</option>
+    <option>EBL (Eastern Bank Limited)</option>
+    <option>DBBL (Dutch-Bangla Bank)</option>
+    <option>BRAC Bank</option>
+    <option>Islami Bank Bangladesh Limited</option>
+    <option>AB Bank</option>
+    <option>Prime Bank</option>
+    <option>City Bank</option>
+    <option>Bank Asia</option>
+    <option>NRB Bank</option>
+    <option>Mercantile Bank</option>
+    <option>One Bank</option>
+  </select>
+</div>
+
+    
+    <!-- Account Number -->
+    <div class="mt-5 ">
+      <label for="account-number" class="font-semibold">Bank Account Number</label><br>
+      <input id="account-number" type="text" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder="Enter 11 digit account number" />
+    </div>
+    
+    <!-- Amount -->
+    <div class="mt-5">
+      <label for="amount" class="font-semibold">Amount to Add</label><br>
+      <input id="add-amount" type="number" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder="Enter amount" />
+    </div>
+    
+    <!-- PIN -->
+    <div class="mt-5">
+      <label for="pin" class="font-semibold">Pin Number</label><br>
+      <input id="pin" type="password" autocomplete="current-password" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder="Enter 4 digit pin" />
+    </div>
+
+    <!-- Submit -->
+    <button id="btn-add-money" class="btn bg-[rgba(8,116,242,1)] text-[20px] text-white py-[14px] mt-3 mb-[20px] w-full rounded-[30px]">
+      Add Money
+    </button>
+    
+  </form>
+</section>
+
+
+
+<!-- cash out form -->
+<section id="cash-out-form" class="max-w-lg m-auto mt-[10px] " style="display: none;">
+  <h1 class="mb-4 pl-3 text-[18px] font-bold">Cash Out</h1>
+  <form class="rounded-3xl bg-white px-7"> 
+
+
+    
+    <!-- Agent Number -->
+    <div class="mt-5 ">
+      <label for="account-number" class="font-semibold">Agent Number</label><br>
+      <input id="cash-account-number" type="text" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder="Enter 11 digit Agent Number" />
+    </div>
+    
+    <!-- Amount -->
+    <div class="mt-5">
+      <label for="amount" class="font-semibold">Amount</label><br>
+      <input id="cash-out-add-amount" type="number" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder=" Enter amount to withdraw" />
+    </div>
+    
+    <!-- PIN -->
+    <div class="mt-5">
+      <label for="pin" class="font-semibold">Pin Number</label><br>
+      <input id="cash-out-pin" type="password" autocomplete="current-password" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder="Enter 4 digit pin" />
+    </div>
+
+    <!-- Submit -->
+    <button id="withdraw-btn" class="btn bg-[rgba(8,116,242,1)] text-[20px] text-white py-[14px] mt-3 mb-[20px] w-full rounded-[30px]">
+     Withdraw Money
+    </button>
+    
+  </form>
+</section>
+
+
+<!-- transfer money form -->
+
+<section id="transfer-form" class="max-w-lg m-auto mt-[10px] " style="display: none;">
+  <h1 class="mb-4 pl-3 text-[18px] font-bold">Transfer Money</h1>
+  <form class="rounded-3xl bg-white px-7"> 
+
+
+    
+    <!-- User Account Number -->
+    <div class="mt-5 ">
+      <label for="User Account Number" class="font-semibold">User Account Number</label><br>
+      <input id="transfer-account-number" type="text" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder="Enter 11 digit Number" />
+    </div>
+    
+    <!-- Amount -->
+    <div class="mt-5">
+      <label for="amount" class="font-semibold">Amount</label><br>
+      <input id="transfer-amount" type="number" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder=" Enter amount to transfer" />
+    </div>
+    
+    <!-- PIN -->
+    <div class="mt-5">
+      <label for="pin" class="font-semibold">Pin Number</label><br>
+      <input id="transfer-pin" type="password" autocomplete="current-password" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder="Enter 4 digit pin" />
+    </div>
+
+    <!-- Submit -->
+    <button id="send-btn" class="btn bg-[rgba(8,116,242,1)] text-[20px] text-white py-[14px] mt-3 mb-[20px] w-full rounded-[30px]">
+    Send Now
+    </button>
+    
+  </form>
+</section>
+
+
+
+<!-- get bonus  -->
+
+
+<section id="bonus-form" class="max-w-lg m-auto mt-[10px] " style="display: none;">
+  <h1 class="mb-4 pl-3 text-[18px] font-bold">Get Bonus</h1>
+  <form class="rounded-3xl bg-white px-7"> 
+
+
+    
+    <!-- Enter Bonus Coupon -->
+    
+    <div class="mt-5">
+      <label for="pin" class="font-semibold">Enter Bonus Coupon</label><br>
+      <input id="bonus-Coupon" type="password" autocomplete="current-password" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder="Enter 4 digit pin" />
+    </div>
+
+    <!-- Get Bonus -->
+    <button id="bonus-btn" class="btn bg-[rgba(8,116,242,1)] text-[20px] text-white py-[14px] mt-3 mb-[20px] w-full rounded-[30px]">
+    Get Bonus 
+    </button>
+    
+  </form>
+</section>
+
+
+
+
+<!-- pay bill -->
+
+<section id="paybill-form" class="max-w-lg m-auto mt-[10px]" style="display: none;">
+  <h1 class="mb-4 pl-3 text-[18px] font-bold">Pay Bill</h1>
+  <form class="rounded-3xl bg-white px-7">  
+    <!-- Select Bill -->
+<div class="py-5">
+  <label for="pay-bill" class="font-semibold">Select To Pay</label>
+  <select id="pay-bill" class="select w-full bg-[#f4f5f7] rounded-[30px] mt-3 border-none">
+    <option disabled selected>Select Bill</option>
+    <option>Electricity Bill</option>
+    <option>Gas Bill</option>
+    <option>Water Bill</option>
+    <option>Mobile Recharge</option>
+    <option>Internet Bill</option>
+    <option>Landline Bill</option>
+    <option>Cable TV Bill</option>
+    <option>Insurance Premium</option>
+    <option>Property Tax</option>
+    <option>Municipality Tax</option>
+    <option>School Fees</option>
+    <option>College Fees</option>
+    <option>Credit Card Payment</option>
+    <option>Loan Installment</option>
+    <option>Donation / Charity</option>
+    <option>Other Utility Bills</option>
+  </select>
+</div>
+
+
+    
+    <!-- Biller Account Number -->
+    <div class="mt-5 ">
+      <label for="Biller Account Number" class="font-semibold">Biller Account Number</label><br>
+      <input id="biller-account-number" type="text" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder="Enter account number" />
+    </div>
+    
+    <!--Amount to Pay-->
+    <div class="mt-5">
+      <label for="amount" class="font-semibold">Amount to Pay</label><br>
+      <input id="Amount-to-Pay" type="number" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder="Add Amount to pay" />
+    </div>
+    
+    <!-- Pin Number-->
+    <div class="mt-5">
+      <label for="pin" class="font-semibold">Pin Number</label><br>
+      <input id="paybill-Pin-Number" type="password" autocomplete="current-password" class="input bg-[#f4f5f7] rounded-[30px] mt-3 border-none w-full" placeholder="Enter 4 digit pin" />
+    </div>
+
+    <!-- Submit -->
+    <button id="paybill-btn" class="btn bg-[rgba(8,116,242,1)] text-[20px] text-white py-[14px] mt-3 mb-[20px] w-full rounded-[30px]">
+     Pay Now
+    </button>
+    
+  </form>
+</section>
+
+
+
+
+
+
+    <script src="./main.js"></script>
+</body>
+</html>
